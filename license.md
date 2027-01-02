@@ -190,6 +190,6 @@ Use the button in the Quick Start section.
 
 ---
 
-*PEAK · Updated 2027-01-01 · Shared under the MIT License*
+*PEAK · Updated 2027-01-02 · Shared under the MIT License*
 
-<!-- last reviewed 2027-01-01 -->
+<!-- last reviewed 2027-01-02 -->
